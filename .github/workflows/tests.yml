@@ -23,6 +23,7 @@ jobs:
         run: |
           python -m pip install pdm
           pdm install --prod
+          pdm run python -m ensurepip
           pdm run python -m pip install pytest httpx
 
       - name: Run Full Tests
